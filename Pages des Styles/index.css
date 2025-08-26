@@ -1,0 +1,35 @@
+.arabic-font {
+  font-family: "Traditional Arabic", Arial, sans-serif;
+}
+
+.book-card:hover,
+.author-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.hero-pattern {
+  background-image: url("https://www.transparenttextures.com/patterns/arabesque.png");
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link.active:after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #f59e0b;
+}

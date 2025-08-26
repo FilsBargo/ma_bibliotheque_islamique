@@ -1,0 +1,297 @@
+/* === Container Principal === */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    #1a1a2e,
+    #16213e
+  ); /* dégradé bleu nuit profond */
+  padding: 2rem;
+}
+
+/* === Carte de Connexion === */
+.auth-card {
+  background: #0f1419; /* bleu nuit très foncé */
+  color: #f0c040; /* jaune doré */
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(240, 192, 64, 0.15); /* ombre jaune subtile */
+  overflow: hidden;
+  max-width: 1000px;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(240, 192, 64, 0.1);
+}
+
+/* === Section Gauche avec Motifs === */
+.logo-section {
+  background: linear-gradient(135deg, #1a1a2e, #16213e); /* dégradé bleu nuit */
+  color: #f0c040; /* jaune doré */
+  padding: 2rem;
+  text-align: center;
+  height: 100%;
+  position: relative;
+  border-right: 2px solid rgba(240, 192, 64, 0.2);
+}
+
+.logo-section .logo {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  color: #ffd700; /* jaune vif pour le logo */
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+.logo-section .welcome-text h2 {
+  font-weight: 700;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #f0c040; /* jaune doré */
+}
+
+.logo-section .welcome-text h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #e6b800; /* jaune plus sombre */
+}
+
+.logo-section .features {
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.logo-section .features div {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: #f0c040;
+}
+
+.logo-section .features i {
+  margin-right: 10px;
+  font-size: 1.2rem;
+  color: #ffd700; /* jaune vif pour icônes */
+}
+
+/* === Motif décoratif === */
+.islamic-pattern {
+  background: url("https://www.transparenttextures.com/patterns/asfalt-dark.png");
+  opacity: 0.03;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+/* === Formulaire de connexion === */
+.form-section {
+  padding: 3rem;
+  position: relative;
+  background: #0f1419; /* bleu nuit très foncé */
+}
+
+.form-section .form-floating label {
+  font-weight: 500;
+  color: #b8860b; /* jaune foncé pour les labels */
+}
+
+.form-section .form-control {
+  background-color: rgba(26, 26, 46, 0.8); /* bleu nuit semi-transparent */
+  border: 1px solid rgba(240, 192, 64, 0.3);
+  color: #f0c040; /* texte jaune */
+}
+
+.form-section .form-control::placeholder {
+  color: rgba(240, 192, 64, 0.6);
+}
+
+.form-section .form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(240, 192, 64, 0.25); /* focus jaune */
+  border-color: #f0c040; /* bordure jaune */
+  background-color: rgba(26, 26, 46, 0.9);
+}
+
+/* === Boutons === */
+.btn-lg {
+  font-size: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f0c040, #e6b800); /* dégradé jaune */
+  border: none;
+  color: #1a1a2e; /* texte bleu nuit */
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(240, 192, 64, 0.3);
+}
+
+.btn-lg:hover {
+  background: linear-gradient(
+    135deg,
+    #ffd700,
+    #f0c040
+  ); /* jaune plus vif au hover */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(240, 192, 64, 0.4);
+  color: #1a1a2e;
+}
+
+/* === Checkbox === */
+.form-check-input {
+  background-color: rgba(26, 26, 46, 0.8);
+  border-color: rgba(240, 192, 64, 0.5);
+}
+
+.form-check-input:checked {
+  background-color: #f0c040;
+  border-color: #f0c040;
+}
+
+.form-check-label {
+  color: #f0c040;
+}
+
+.form-check-label i {
+  font-size: 1rem;
+  color: #ffd700; /* jaune vif */
+}
+
+/* === Liens === */
+.text-muted {
+  color: #f0c040 !important;
+}
+.text-primary {
+  color: #f0c040 !important;
+}
+
+.text-muted:hover {
+  text-decoration: underline;
+  color: #ffd700 !important; /* jaune vif au hover */
+}
+
+.text-primary:hover,
+.text-decoration-none:hover {
+  text-decoration: underline;
+  color: #ffd700 !important; /* jaune vif au hover */
+}
+
+/* === Alertes === */
+.alert {
+  font-size: 0.95rem;
+  border-radius: 10px;
+  background-color: rgba(26, 26, 46, 0.9);
+  border-color: rgba(240, 192, 64, 0.3);
+  color: #f0c040;
+}
+
+.alert-danger {
+  background-color: rgba(220, 53, 69, 0.1);
+  border-color: rgba(220, 53, 69, 0.3);
+  color: #ff6b6b;
+}
+
+.alert-success {
+  background-color: rgba(25, 135, 84, 0.1);
+  border-color: rgba(25, 135, 84, 0.3);
+  color: #51cf66;
+}
+
+/* === Modal === */
+.modal-content {
+  border-radius: 20px;
+  background-color: #0f1419; /* bleu nuit */
+  border: 1px solid rgba(240, 192, 64, 0.2);
+}
+
+.modal-header {
+  border-bottom-color: rgba(240, 192, 64, 0.2);
+}
+
+.modal-header .modal-title {
+  color: #f0c040;
+}
+
+.modal-body {
+  color: #f0c040;
+}
+
+.modal-body .btn {
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f0c040, #e6b800);
+  border: none;
+  color: #1a1a2e;
+  font-weight: 600;
+}
+
+.modal-body .btn:hover {
+  background: linear-gradient(135deg, #ffd700, #f0c040);
+  color: #1a1a2e;
+}
+
+/* === Animation légère pour le focus input === */
+.form-floating {
+  transition: transform 0.2s ease;
+}
+
+.form-floating:focus-within {
+  transform: translateY(-2px);
+}
+
+/* === Validation === */
+.is-valid {
+  border-color: #51cf66 !important; /* vert adapté au thème */
+}
+
+.is-invalid {
+  border-color: #ff6b6b !important; /* rouge adapté au thème */
+}
+
+/* === Effets de brillance pour le thème === */
+.logo-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 215, 0, 0.1) 50%,
+    transparent 70%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* === Amélioration de la lisibilité === */
+.form-section h1,
+.form-section h2,
+.form-section h3 {
+  color: #f0c040;
+}
+
+.form-section p,
+.form-section small {
+  color: rgba(240, 192, 64, 0.8);
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .auth-container {
+    padding: 1rem;
+  }
+
+  .auth-card {
+    margin: 1rem;
+  }
+
+  .logo-section {
+    padding: 1.5rem;
+  }
+
+  .form-section {
+    padding: 2rem;
+  }
+}
